@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Money Store</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+}
+header{
+  background:#020617;
+  padding:15px;
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
+}
+.container{ padding:15px; }
+.card{
+  background:#020617;
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:10px;
+}
+button{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  background:#229ED9;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+  color:white;
+}
+button:hover{ background:#1d8bbf; }
+img{
+  width:100%;
+  border-radius:10px;
+}
+hr{ border:1px solid #1e293b; margin:10px 0; }
+footer{
+  text-align:center;
+  font-size:13px;
+  padding:10px;
+  color:#94a3b8;
+}
+</style>
+
+<script>
+function orderTelegram(game, pack, price){
+  let msg = "Hello 👋\n" +
+            "Game: " + game + "\n" +
+            "Pack: " + pack + "\n" +
+            "Price: " + price + "\n" +
+            "Payment done. Please confirm.";
+
+  window.location.href =
+    "https://t.me/mastan231?text=" + encodeURIComponent(msg);
+}
+</script>
+</head>
+
+<body>
+
+<header>🎮 Game Topzone.</header>
+
+<div class="container">
+
+<div class="card">
+<h3>🎯 Available Games</h3>
+<p>✔ Free Fire</p>
+<p>✔ BGMI / PUBG</p>
+<p>✔ Call of Duty</p>
+</div>
+
+<div class="card">
+<h3>💰 Game Money Price List</h3>
+
+<h4>🔥 Free Fire Diamonds</h4>
+<p>100 💎 – ₹80</p>
+<button onclick="orderTelegram('Free Fire','100 Diamonds','₹80')">
+Buy via Telegram
+</button>
+
+<p>310 💎 – ₹220</p>
+<button onclick="orderTelegram('Free Fire','310 Diamonds','₹220')">
+Buy via Telegram
+</button>
+
+<p>520 💎 – ₹360</p>
+<button onclick="orderTelegram('Free Fire','520 Diamonds','₹360')">
+Buy via Telegram
+</button>
+
+<p>1060 💎 – ₹720</p>
+<button onclick="orderTelegram('Free Fire','1060 Diamonds','₹720')">
+Buy via Telegram
+</button>
+
+<hr>
+
+<h4>🟢 BGMI / PUBG UC</h4>
+<p>60 UC – ₹65</p>
+<button onclick="orderTelegram('BGMI / PUBG','60 UC','₹65')">
+Buy via Telegram
+</button>
+
+<p>180 UC – ₹200</p>
+<button onclick="orderTelegram('BGMI / PUBG','180 UC','₹200')">
+Buy via Telegram
+</button>
+
+<p>325 UC – ₹360</p>
+<button onclick="orderTelegram('BGMI / PUBG','325 UC','₹360')">
+Buy via Telegram
+</button>
+
+<p>660 UC – ₹720</p>
+<button onclick="orderTelegram('BGMI / PUBG','660 UC','₹720')">
+Buy via Telegram
+</button>
+
+<hr>
+
+<h4>🔵 Call of Duty CP</h4>
+<p>80 CP – ₹80</p>
+<button onclick="orderTelegram('Call of Duty','80 CP','₹80')">
+Buy via Telegram
+</button>
+
+<p>420 CP – ₹390</p>
+<button onclick="orderTelegram('Call of Duty','420 CP','₹390')">
+Buy via Telegram
+</button>
+
+<p>880 CP – ₹780</p>
+<button onclick="orderTelegram('Call of Duty','880 CP','₹780')">
+Buy via Telegram
+</button>
+</div>
+
+<div class="card">
+<h3>📸 Payment Scanner</h3>
+<p>Scan & Pay via UPI</p>
+
+<img src="scanner.png" alt="UPI Scanner">
+
+<p style="text-align:center;font-size:14px;color:#cbd5f5;">
+UPI ID: <b>8287487040@fam</b><br>
+Name: <b>Amol Ahir</b>
+</p>
+
+<p style="font-size:12px;color:#94a3b8;text-align:center;">
+Payment ke baad screenshot Telegram par bheje
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Game Money Store | Instant Delivery
+</footer>
+
+</body>
+</html>
